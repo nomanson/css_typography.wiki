@@ -1,0 +1,1 @@
+The pixel value for your line height will be your magic number. This number means everything to your design. All line heights and margins will be this number or multiples thereof. I find it useful to always keep it in mind and stick to it.
